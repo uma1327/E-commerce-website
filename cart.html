@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Shopping Cart - Time Watch</title>
+    
+    <!-- Link to our basic stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= HEADER & NAVIGATION ================= -->
+    <header>
+        <div class="navbar">
+            <!-- Website Logo -->
+            <div class="logo">
+                <a href="index.html"><h1>TIME WATCH</h1></a>
+            </div>
+            
+            <!-- Navigation Links (Cart is marked active) -->
+            <div class="nav-links">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <!-- Link element where the cart count badge is dynamically updated -->
+                    <li><a href="cart.html" class="active" id="cart-link">Cart (0)</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= SHOPPING CART DETAILS SECTION ================= -->
+    <div class="container">
+        <h2 class="section-title">Your Cart</h2>
+        
+        <!-- EMPTY CART VIEW: 
+             JavaScript displays this block if there are no items in LocalStorage -->
+        <div id="empty-cart-view" class="empty-message" style="display: none;">
+            <p>Your shopping cart is currently empty.</p>
+            <a href="products.html" class="hero-btn" style="color: #333333; text-decoration: none;">Go to Products</a>
+        </div>
+
+        <!-- CART CONTENT VIEW: 
+             JavaScript displays this block when there are items in the cart -->
+        <div id="cart-content-view" style="display: none; overflow: hidden; margin-bottom: 40px;">
+            
+            <!-- Traditional HTML Table for presenting rows of cart data. 
+                 This is a classic structure used in introductory web courses. -->
+            <table class="cart-table">
+                <thead>
+                    <tr>
+                        <th width="15%">Product Image</th>
+                        <th width="35%">Product Name</th>
+                        <th width="15%">Price</th>
+                        <th width="15%">Quantity</th>
+                        <th width="10%">Total Price</th>
+                        <th width="10%">Action</th>
+                    </tr>
+                </thead>
+                <!-- JavaScript (displayCart() in script.js) will insert all rows here -->
+                <tbody id="cart-table-body">
+                    <!-- Dynamic rows injected here -->
+                </tbody>
+            </table>
+
+            <!-- Cart Order Summary Block -->
+            <div class="cart-summary">
+                <div class="summary-item">
+                    Subtotal: <span id="subtotal-price" style="float: right;">₹0.00</span>
+                </div>
+                <div class="summary-item">
+                    Shipping: <span style="float: right;">Free</span>
+                </div>
+                <div class="summary-item summary-total">
+                    Total: <span id="total-price" style="float: right;">₹0.00</span>
+                </div>
+                <!-- Inline click handler for checking out -->
+                <button class="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ================= FOOTER SECTION ================= -->
+    <footer>
+        <div class="footer-content">
+            
+            <!-- Bio Column -->
+            <div class="footer-box">
+                <h4>Time Watch</h4>
+                <p>Offering simple, high-quality, and minimalist timepieces. We believe in affordable luxury and classic style.</p>
+            </div>
+
+            <!-- Links Column -->
+            <div class="footer-box">
+                <h4>Shop Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">All Products</a></li>
+                    <li><a href="cart.html">View Cart</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Column -->
+            <div class="footer-box">
+                <h4>Contact Us</h4>
+                <p>Email: support@timewatch.com</p>
+                <p>Phone: +1 (555) 019-2834</p>
+                <p>Address: 100 Horology Ave, Geneva</p>
+            </div>
+
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Time Watch. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Link to our JavaScript logic file -->
+    <script src="script.js"></script>
+</body>
+</html>

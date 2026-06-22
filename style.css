@@ -1,0 +1,442 @@
+/* ==========================================
+   STYLE.CSS (VERSION 2 - BEGINNER STYLE)
+   ==========================================
+   This stylesheet uses very basic CSS rules.
+   It uses the standard Arial font and simple layouts.
+   It does not use advanced transitions, custom google fonts, 
+   glassmorphism, or box shadows. It looks like a student's first CSS project.
+*/
+
+/* Reset margins and paddings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+    background-color: #ffffff;
+    line-height: 1.5;
+}
+
+/* Base header and navigation bar styling */
+header {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+.navbar {
+    width: 80%;
+    margin: 0 auto;
+    padding: 15px 0;
+    overflow: hidden; /* Clear floats */
+}
+
+.logo {
+    float: left;
+}
+
+.logo h1 {
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+.logo a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.nav-links {
+    float: right;
+    margin-top: 5px;
+}
+
+.nav-links ul {
+    list-style-type: none;
+}
+
+.nav-links li {
+    display: inline;
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    text-decoration: underline; /* Simple text underline on hover */
+    color: #cccccc;
+}
+
+/* Hero Banner Section */
+.hero {
+    background-image: url('../images/hero_banner.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    text-align: center;
+    color: #ffffff;
+    padding-top: 100px;
+    /* Basic text shadow to read on background */
+    text-shadow: 2px 2px 4px #000000; 
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #ffffff;
+    color: #333333;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid #ffffff;
+}
+
+.hero-btn:hover {
+    background-color: #333333;
+    color: #ffffff;
+}
+
+/* General Page Sectioning */
+.container {
+    width: 80%;
+    margin: 0 auto;
+    padding: 40px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+}
+
+/* About Section */
+.about-box {
+    background-color: #f4f4f4;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    text-align: center;
+}
+
+.about-box p {
+    margin-bottom: 15px;
+}
+
+/* Why Choose Us & Reviews sections - Basic Stack Layouts */
+.features-container {
+    overflow: hidden; /* Clear floats */
+    margin-top: 20px;
+}
+
+.feature-box {
+    width: 30%;
+    float: left;
+    margin-right: 5%;
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    padding: 15px;
+    text-align: center;
+}
+
+.feature-box:last-child {
+    margin-right: 0;
+}
+
+.feature-box h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+/* Review Cards Layout */
+.reviews-container {
+    overflow: hidden; /* Clear floats */
+    margin-top: 20px;
+}
+
+.review-box {
+    width: 30%;
+    float: left;
+    margin-right: 5%;
+    background-color: #f9f9f9;
+    border: 1px solid #dddddd;
+    padding: 15px;
+    text-align: center;
+}
+
+.review-box:last-child {
+    margin-right: 0;
+}
+
+.review-stars {
+    color: #333333;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.review-author {
+    margin-top: 10px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* Product Cards Grid (uses basic float or simple flexbox) */
+.products-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.product-card {
+    width: 22%; /* Show roughly 4 in a row */
+    border: 1px solid #cccccc;
+    padding: 10px;
+    margin-bottom: 25px;
+    text-align: center;
+    background-color: #ffffff;
+}
+
+.product-img-box {
+    background-color: #f4f4f4;
+    height: 180px;
+    line-height: 180px; /* Vertically center images */
+    margin-bottom: 10px;
+    border: 1px solid #eeeeee;
+}
+
+.product-img-box img {
+    max-height: 160px;
+    max-width: 100%;
+    vertical-align: middle;
+    display: inline-block;
+}
+
+.product-title {
+    font-size: 16px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.product-info {
+    font-size: 12px;
+    color: #666666;
+    margin-bottom: 10px;
+    height: 36px;
+    overflow: hidden; /* Prevent text overflow */
+}
+
+.product-price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333333;
+    margin-bottom: 10px;
+}
+
+/* Add to Cart Buttons */
+.cart-btn {
+    background-color: #333333;
+    color: #ffffff;
+    border: none;
+    padding: 8px 12px;
+    width: 100%;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.cart-btn:hover {
+    background-color: #666666;
+}
+
+/* Cart Page Styles - Traditional HTML Table Layout */
+.cart-table {
+    width: 100%;
+    border-collapse: collapse; /* Merges borders */
+    margin-bottom: 20px;
+}
+
+.cart-table th, 
+.cart-table td {
+    border: 1px solid #cccccc;
+    padding: 12px;
+    text-align: left;
+}
+
+.cart-table th {
+    background-color: #f4f4f4;
+}
+
+.cart-img {
+    width: 50px;
+    height: 50px;
+}
+
+.qty-select {
+    padding: 5px;
+}
+
+.remove-btn {
+    background-color: #ff3333;
+    color: #ffffff;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+.remove-btn:hover {
+    background-color: #cc0000;
+}
+
+/* Summary Card Layout */
+.cart-summary {
+    background-color: #f4f4f4;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    width: 300px;
+    float: right;
+}
+
+.summary-item {
+    margin-bottom: 10px;
+}
+
+.summary-total {
+    border-top: 1px solid #cccccc;
+    padding-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.checkout-btn {
+    background-color: #333333;
+    color: #ffffff;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.checkout-btn:hover {
+    background-color: #666666;
+}
+
+.empty-message {
+    text-align: center;
+    border: 1px dashed #999999;
+    padding: 40px;
+    background-color: #f9f9f9;
+}
+
+.empty-message p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* Footer Section */
+footer {
+    background-color: #333333;
+    color: #ffffff;
+    padding: 30px 0;
+    text-align: center;
+    clear: both; /* Clear float layouts */
+}
+
+.footer-content {
+    width: 80%;
+    margin: 0 auto;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.footer-box {
+    width: 30%;
+    float: left;
+    margin-right: 5%;
+    text-align: left;
+}
+
+.footer-box:last-child {
+    margin-right: 0;
+}
+
+.footer-box h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #555555;
+    padding-bottom: 5px;
+}
+
+.footer-box p, 
+.footer-box li {
+    font-size: 14px;
+    color: #cccccc;
+}
+
+.footer-box ul {
+    list-style-type: none;
+}
+
+.footer-box a {
+    color: #cccccc;
+    text-decoration: none;
+}
+
+.footer-box a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    font-size: 12px;
+    color: #888888;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .navbar {
+        width: 95%;
+    }
+    .logo, .nav-links {
+        float: none;
+        text-align: center;
+    }
+    .nav-links {
+        margin-top: 15px;
+    }
+    .nav-links li {
+        margin: 0 10px;
+    }
+    .container {
+        width: 95%;
+    }
+    .feature-box, .review-box, .footer-box {
+        width: 100%;
+        float: none;
+        margin-right: 0;
+        margin-bottom: 20px;
+    }
+    .product-card {
+        width: 48%; /* Show 2 per row on smaller screens */
+    }
+    .cart-summary {
+        width: 100%;
+        float: none;
+    }
+}

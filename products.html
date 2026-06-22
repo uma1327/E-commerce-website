@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products Collection - Time Watch</title>
+    
+    <!-- Link to our basic stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= HEADER & NAVIGATION ================= -->
+    <header>
+        <div class="navbar">
+            <!-- Website Logo -->
+            <div class="logo">
+                <a href="index.html"><h1>TIME WATCH</h1></a>
+            </div>
+            
+            <!-- Navigation Links (Products is marked as active) -->
+            <div class="nav-links">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html" class="active">Products</a></li>
+                    <!-- Link element where the cart count badge is dynamically updated -->
+                    <li><a href="cart.html" id="cart-link">Cart (0)</a></li>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= PRODUCTS MAIN COLLECTION ================= -->
+    <div class="container">
+        <h2 class="section-title">All Watches</h2>
+        <p style="text-align: center; margin-top: -20px; margin-bottom: 40px; color: #666666;">
+            Select from our 10 simple watch styles. Click "Add to Cart" to add it to your order.
+        </p>
+        
+        <!-- Products Wrapper - displays 10 watch cards -->
+        <!-- We use inline "onclick" attributes here. This is the simplest way for a beginner 
+             to trigger a JavaScript function with custom parameters. -->
+        <div class="products-wrapper">
+            
+            <!-- Watch Card 1 -->
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="../images/watch_black.png" alt="Classic Noir">
+                </div>
+                <div class="product-title">Classic Noir</div>
+                <div class="product-info">Quartz Movement, Matte Black Leather Strap</div>
+                <div class="product-price">₹9,999.00</div>
+                <button class="cart-btn" onclick="addToCart('watch_1', 'Classic Noir', '9999.00', '../images/watch_black.png')">Add to Cart</button>
+            </div>
+
+            <!-- Watch Card 2 -->
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="../images/watch_silver.png" alt="Minimalist Silver">
+                </div>
+                <div class="product-title">Minimalist Silver</div>
+                <div class="product-info">Stainless Steel Mesh Band, Silver Dial</div>
+                <div class="product-price">₹11,999.00</div>
+                <button class="cart-btn" onclick="addToCart('watch_2', 'Minimalist Silver', '11999.00', '../images/watch_silver.png')">Add to Cart</button>
+            </div>
+
+            <!-- Watch Card 3 -->
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="../images/watch_gold.png" alt="Vintage Gold">
+                </div>
+                <div class="product-title">Vintage Gold</div>
+                <div class="product-info">Gold Metallic Plated Link Band, Cream Face</div>
+                <div class="product-price">₹14,999.00</div>
+                <button class="cart-btn" onclick="addToCart('watch_3', 'Vintage Gold', '14999.00', '../images/watch_gold.png')">Add to Cart</button>
+            </div>
+
+            <!-- Watch Card 4 -->
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="../images/watch_leather.png" alt="Retro Leather">
+                </div>
+                <div class="product-title">Retro Leather</div>
+                <div class="product-info">Swiss Mechanical Movement, Vintage Tan Strap</div>
+                <div class="product-price">₹10,999.00</div>
+                <button class="cart-btn" onclick="addToCart('watch_4', 'Retro Leather', '10999.00', '../images/watch_leather.png')">Add to Cart</button>
+            </div>
+
+            <!-- Watch Card 5 -->
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="../images/watch_black.png" alt="Monochrome Stealth">
+                </div>
+                <div class="product-title">Monochrome Stealth</div>
+                <div class="product-info">All-black Case, Dark Gray Markers, Silicone Strap</div>
+                <div class="product-price">₹8,999.00</div>
+                <button class="cart-btn" onclick="addToCart('watch_5', 'Monochrome Stealth', '8999.00', '../images/watch_black.png')">Add to Cart</button>
+            </div>
+
+            <!-- Watch Card 6 -->
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="../images/watch_silver.png" alt="Midnight Steel">
+                </div>
+                <div class="product-title">Midnight Steel</div>
+                <div class="product-info">Brushed Silver Casing, Deep Navy Dial face</div>
+                <div class="product-price">₹12,999.00</div>
+                <button class="cart-btn" onclick="addToCart('watch_6', 'Midnight Steel', '12999.00', '../images/watch_silver.png')">Add to Cart</button>
+            </div>
+
+            <!-- Watch Card 7 -->
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="../images/watch_gold.png" alt="Rose Gold Classic">
+                </div>
+                <div class="product-title">Rose Gold Classic</div>
+                <div class="product-info">Polished Rose Gold finish, Dark Leather Band</div>
+                <div class="product-price">₹13,999.00</div>
+                <button class="cart-btn" onclick="addToCart('watch_7', 'Rose Gold Classic', '13999.00', '../images/watch_gold.png')">Add to Cart</button>
+            </div>
+
+            <!-- Watch Card 8 -->
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="../images/watch_leather.png" alt="Explorer Brown">
+                </div>
+                <div class="product-title">Explorer Brown</div>
+                <div class="product-info">Scratch-resistant glass, Rugged Chestnut Strap</div>
+                <div class="product-price">₹10,499.00</div>
+                <button class="cart-btn" onclick="addToCart('watch_8', 'Explorer Brown', '10499.00', '../images/watch_leather.png')">Add to Cart</button>
+            </div>
+
+            <!-- Watch Card 9 -->
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="../images/watch_silver.png" alt="Chrono Slate">
+                </div>
+                <div class="product-title">Chrono Slate</div>
+                <div class="product-info">Full stop-watch features, slate gray dial face</div>
+                <div class="product-price">₹15,999.00</div>
+                <button class="cart-btn" onclick="addToCart('watch_9', 'Chrono Slate', '15999.00', '../images/watch_silver.png')">Add to Cart</button>
+            </div>
+
+            <!-- Watch Card 10 -->
+            <div class="product-card">
+                <div class="product-img-box">
+                    <img src="../images/watch_black.png" alt="Titan Black">
+                </div>
+                <div class="product-title">Titan Black</div>
+                <div class="product-info">Titanium alloy case, Carbon fiber matte strap</div>
+                <div class="product-price">₹14,499.00</div>
+                <button class="cart-btn" onclick="addToCart('watch_10', 'Titan Black', '14499.00', '../images/watch_black.png')">Add to Cart</button>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- ================= FOOTER SECTION ================= -->
+    <footer>
+        <div class="footer-content">
+            
+            <!-- Bio Column -->
+            <div class="footer-box">
+                <h4>Time Watch</h4>
+                <p>Offering simple, high-quality, and minimalist timepieces. We believe in affordable luxury and classic style.</p>
+            </div>
+
+            <!-- Links Column -->
+            <div class="footer-box">
+                <h4>Shop Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">All Products</a></li>
+                    <li><a href="cart.html">View Cart</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Column -->
+            <div class="footer-box">
+                <h4>Contact Us</h4>
+                <p>Email: support@timewatch.com</p>
+                <p>Phone: +1 (555) 019-2834</p>
+                <p>Address: 100 Horology Ave, Geneva</p>
+            </div>
+
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Time Watch. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Link to our JavaScript logic file -->
+    <script src="script.js"></script>
+</body>
+</html>
